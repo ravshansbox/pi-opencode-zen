@@ -89,8 +89,8 @@ Use `"key": "public"` for anonymous mode.
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
